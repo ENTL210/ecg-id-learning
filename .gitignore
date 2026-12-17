@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Dataset (downloaded by the scripts)
+ecgid/
+data/
+
+# Trained model files (can get really large; only save results)
+*.pt
+*.pth
+*.npz
+
+# macOS and editors
+.DS_Store
+*.swp 
+*~
+
+# Virtual environments
+.venv
+.env
